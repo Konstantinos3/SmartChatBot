@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Register</title>
+    <link rel="icon" type="image/x-icon" href="/static/favicon.png">
+    <meta name="description" content="Register page">
+    <meta name="author" content="My Site Name">
+
+    <meta property="og:title" content="Register">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://WWW.mysite">
+    <meta propery="og:description" content="A brief description">
+    <meta property="og:image" content="image.png">
+
+    <link rel="icon" href="/favicon.ico">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+
+    <--Css file-->
+    <link rel="stylesheet" href="static/style.css">
+</head>
+
+<body>
+    <header>
+        <p><a href="/">SmartChatBot</a></p>
+    </header>
+        <nav class="navbar">
+        <ul>
+            <li><a href="/login">Login</a></li>
+            <li><a href="/register">Register</a></li>
+        </ul>
+    </nav> 
+    <main>
+        <h1>Register</h1>
+        <div class="container">
+            <img src="static/roboticon.jpg" alt="mascot">
+        </div>  
+        {% if error %}
+            <p class="error">{{ error }}</p>
+        {% endif %}      
+        <form method="post">
+            <input type="text" name="username" placeholder="Username">
+            <input type="password" name="password" placeholder="Password">
+            <button type="submit">register</button>
+        </form>
+    </main>
+    <footer>
+        <p>A strong password is one with a lot of characters.</p>
+    </footer>
+</body>
+
+</html>
